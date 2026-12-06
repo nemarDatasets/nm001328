@@ -1,0 +1,27 @@
+{
+  "TaskName": "bubbledfacedetection",
+  "TaskDescription": "Bubbled phase-randomized noise-texture trials (-300 to +1000 ms epoched 1-30 Hz CSD-transformed EEG; Rousselet et al., 2014).",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo (128-channel ABC radial cap)",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "Reference-free Current Source Density (surface Laplacian) derivative",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "BioSemi 128-channel ABC radial system (retained clean scalp channels per subject)",
+  "RecordingType": "epoched",
+  "RecordingDuration": 1429.596,
+  "SoftwareFilters": {
+    "Non-causal 4th-order Butterworth bandpass filter (Rousselet et al. 2014)": {
+      "HighPassCutoffHz": 1.0,
+      "LowPassCutoffHz": 30.0
+    }
+  },
+  "HardwareFilters": "n/a",
+  "EEGChannelCount": 118,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "EpochLength": 1.302
+}

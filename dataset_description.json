@@ -1,0 +1,33 @@
+{
+  "Name": "Data from: Eye coding mechanisms in early human face event-related potentials",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Guillaume A. Rousselet",
+    "Robin A. A. Ince",
+    "Nicola J. van Rijsbergen",
+    "Philippe G. Schyns"
+  ],
+  "Version": "1.0.0",
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB & CSD Toolbox preprocessing pipeline (Rousselet et al., 2014)",
+      "Description": "500 Hz downsampling, non-causal 4th-order Butterworth 1-30 Hz bandpass filtering, -300 to +1000 ms epoching, -300 to 0 ms baseline correction, visual bad-channel/trial rejection, ICA ocular artifact removal, and spherical-spline Current Source Density (CSD) surface Laplacian transformation."
+    }
+  ],
+  "HowToAcknowledge": "Please cite Rousselet et al. (2014, Journal of Vision 14(13):7, https://doi.org/10.1167/14.13.7) and Dryad https://doi.org/10.5061/dryad.8m2g3.",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5061/dryad.8m2g3",
+      "URL": "https://doi.org/10.5061/dryad.8m2g3"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1167/14.13.7",
+    "https://doi.org/10.5061/dryad.8m2g3"
+  ],
+  "EthicsApprovals": [
+    "Prior to the experiment, all subjects read a study information sheet and signed an informed consent form. The experiment was approved by the local ethics committee with approval no. CSE00740."
+  ]
+}

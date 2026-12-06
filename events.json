@@ -1,0 +1,32 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds within the concatenated epoched recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration (1.302 s for each 651-sample epoch; 0.0 s for stimulus onset)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Epoch start boundary or stimulus presentation onset (+0.300 s into each -300..+1000 ms epoch)",
+    "Levels": {
+      "epoch_boundary": "Start of a 1.302 s (-300 to +1000 ms, 651 samples at 500 Hz) preprocessed ERP epoch",
+      "bubble_face_stimulus": "Onset (0 ms = +0.300 s from epoch start) of a Gaussian-bubbled human face image",
+      "bubble_noise_stimulus": "Onset (0 ms = +0.300 s from epoch start) of a Gaussian-bubbled phase-randomized noise image"
+    }
+  },
+  "response_choice": {
+    "Description": "Participant button-press classification on that trial",
+    "Levels": {
+      "face": "Participant classified stimulus as a face (upstream response = 1)",
+      "noise": "Participant classified stimulus as noise (upstream response = 2)"
+    }
+  },
+  "reaction_time_ms": {
+    "Description": "Participant reaction time relative to stimulus onset",
+    "Units": "ms"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 500.0 Hz"
+  }
+}

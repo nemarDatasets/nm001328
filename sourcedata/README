@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.5061/dryad.8m2g3` / `https://doi.org/10.5061/dryad.8m2g3`)
+
+Source deposit: Guillaume A. Rousselet, Robin A. A. Ince, Nicola J. van Rijsbergen, and Philippe G. Schyns, `Data from: Eye coding mechanisms in early human face event-related potentials`, Dryad / Zenodo, https://doi.org/10.5061/dryad.8m2g3 (https://doi.org/10.5061/dryad.8m2g3, `CC0-1.0`).
+
+- Converted from `data.7z`: all `15` subject MATLAB v7.3 files (`data_s1.mat`..`data_s15.mat`) -> `30` epoched `500.0 Hz` `IEEE_FLOAT_32` BrainVision files (`acq-face` from `feeg` and `acq-noise` from `neeg`, with `fresp`/`frt` and `nresp`/`nrt` preserved in `*_events.tsv`).
+- Omitted from BIDS tree: per-trial pixel mask arrays (`fbubs`, `nbubs`, `eyebubs`), `Biosemi128_electrodelayout.tif` (binary image omitted to keep git history free of `.tif` files), `metadata.mat`, and `example.m`.

@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS derivative conversion of all 15 subjects (30 epoched 500 Hz CSD BrainVision runs across acq-face and acq-noise) from Dryad/Zenodo 10.5061/dryad.8m2g3 (https://doi.org/10.5061/dryad.8m2g3; Rousselet et al., 2014, Journal of Vision 10.1167/14.13.7, CC0-1.0) with per-trial behavioral response/RT events, verbatim CSE00740 ethics approval, and 4-file derivatives/neuralreport QC.

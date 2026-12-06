@@ -1,0 +1,14 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier mapped from upstream data_s1.mat..data_s15.mat"
+  },
+  "retained_channels": {
+    "Description": "Number of artifact-free BioSemi scalp channels retained after preprocessing"
+  },
+  "n_face_trials": {
+    "Description": "Number of retained bubbled face-image epochs (feeg)"
+  },
+  "n_noise_trials": {
+    "Description": "Number of retained bubbled noise-texture epochs (neeg)"
+  }
+}
