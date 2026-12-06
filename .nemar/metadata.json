@@ -1,12 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Eye coding mechanisms in early human face event-related potentials",
+  "description": "Preprocessed, epoched Current Source Density (CSD) transformed 128-channel BioSemi ActiveTwo EEG recordings from 15 healthy adults performing a face versus noise detection task with Gaussian-bubbled stimuli. Epochs span -300 to +1000 ms around stimulus onset at 500 Hz. The data support investigation of how eye information is coded in early face event-related potentials, and were converted from the original Dryad release to BIDS with BrainVision files.",
+  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at the University of Glasgow. Data were downsampled to 500 Hz and bandpass filtered at 1-30 Hz (non-causal 4th-order Butterworth). They were epoched from -300 to +1000 ms with baseline correction from -300 to 0 ms. Bad channels and trials were rejected visually, ocular ICA components were removed, and a spherical-spline CSD surface Laplacian transform was applied.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Guillaume A. Rousselet": {},
     "Robin A. A. Ince": {},
     "Nicola J. van Rijsbergen": {},
     "Philippe G. Schyns": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "eye coding"
+    },
+    {
+      "term": "current source density"
+    },
+    {
+      "term": "bubbles"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.8m2g3",
@@ -29,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Eye coding mechanisms in early human face event-related potentials",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.31 GB (62 files)"
   ],
@@ -47,29 +69,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Preprocessed, epoched Current Source Density (CSD) transformed 128-channel BioSemi ActiveTwo EEG recordings from 15 healthy adults performing a Gaussian-bubbled face versus noise detection task at the University of Glasgow. Data were bandpass filtered (1-30 Hz), epoched from -300 to +1000 ms around stimulus onset, cleaned of bad channels, trials and ocular ICA components, and converted to BrainVision format. The dataset supports investigation of eye-related coding mechanisms in early face event-related potentials.",
-  "methods_description": "128-channel BioSemi ActiveTwo EEG was recorded while participants judged face versus noise stimuli revealed through Gaussian bubble masks. Preprocessing included 500 Hz downsampling, non-causal 4th-order Butterworth 1-30 Hz filtering, epoching from -300 to +1000 ms with baseline correction, visual bad channel/trial rejection, ICA ocular artifact removal, and spherical-spline CSD surface Laplacian transformation.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "face perception"
-    },
-    {
-      "term": "current source density"
-    },
-    {
-      "term": "bubbles"
-    },
-    {
-      "term": "eye coding"
-    }
-  ],
-  "source_hash": "e4c03dc730a966dcaee61f133dc96c305224edfe687358fab39d9132023516aa"
+  "source_hash": "49af30cc0079b53fad11423fba9e87333bd1ec8bcb9a7aa4b2a7e73928c56357"
 }
